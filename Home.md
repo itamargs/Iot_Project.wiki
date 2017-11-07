@@ -1,9 +1,9 @@
 **Welcome to our Wiki page!**
 -
 
-Project repository - code management
+ Project diary -  [Click here](https://calendar.google.com/calendar/embed?src=https://calendar.google.com/calendar/embed?src=e0luturcbaalb57knbt17hq83k%40group.calendar.google.com&ctz=Asia%2FJerusalem) 
 
-Diary
+Project repository - code management
 
 Documents - project documentation
 
