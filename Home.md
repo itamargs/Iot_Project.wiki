@@ -1,11 +1,15 @@
 **HOME**
 -
 
-## Disclaimer
+## Disclaimer 
+
 This project is developed as part of the requirements for our B.Sc studying at [Azrieli College of Engineering](https://www.jce.ac.il/), Jerusalem, Israel.
 
 
-**Relevant Links:**
+
+
+
+### Relevant Links:
 
 Diary -  [Project diary](https://calendar.google.com/calendar/embed?src=e0luturcbaalb57knbt17hq83k%40group.calendar.google.com&ctz=Asia%2FJerusalem) 
 
