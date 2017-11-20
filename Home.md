@@ -1,5 +1,8 @@
-**Welcome to our Wiki page!**
+**HOME**
 -
+
+## Disclaimer
+This project is developed as part of the requirements for our B.Sc studying at [Azrieli College of Engineering](https://www.jce.ac.il/), Jerusalem, Israel.
 
 Diary -  [Project diary](https://calendar.google.com/calendar/embed?src=e0luturcbaalb57knbt17hq83k%40group.calendar.google.com&ctz=Asia%2FJerusalem) 
 
