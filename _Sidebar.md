@@ -9,5 +9,5 @@
     * Iteration 0 -  [ZFR](https://github.com/itamargs/Iot_Project/wiki/Iteration-0-ZFR) 
 
 * [Documents](https://github.com/itamargs/Iot_Project/wiki/Documents):
-  * Project Proposal
+  * [Project Proposal](https://github.com/itamargs/Iot_Project/blob/master/proposal.pdf)
    
