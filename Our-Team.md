@@ -15,4 +15,4 @@
 We both B.Sc student in our finale year of our degree.
 Each of us come with different way of thinking and is own creativity!
 Itamar works in the syber unit of the Social Security
-Ori works as a QA Analyst in Wellsense company/
+Ori works as a QA Analyst in Wellsense company.
