@@ -1,1 +1,1 @@
-[Proposal](https://github.com/itamargs/Iot_Project/blob/master/proposal.pdf)
+[Proposal](https://github.com/itamargs/Iot_Project/blob/master/proposal.pdf) - Project proposal report
