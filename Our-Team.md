@@ -1,13 +1,14 @@
 ## Team Members:
 
-<img src="http://www.interload.co.il/upload/4947057.jpg" width="100px" height="100px">
-
-[Ori Halyo](https://github.com/OriHalyo)
-
-
+<img src="http://www.interload.co.il/upload/4947057.jpg" width="100px" height="100px"> &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="http://www.interload.co.il/upload/1123484.jpg" width="100px" height="100px">
 
-[Itamar Goldstein](https://github.com/itamargs)
+&nbsp;&nbsp;&nbsp;&nbsp;[_Ori Halyo_](https://github.com/OriHalyo)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [_Itamar Goldstein_](https://github.com/itamargs)
+
+
+<br/>
+
 
 ## Team Diversity
 
