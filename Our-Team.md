@@ -1,11 +1,14 @@
+
 ## Team Members:
 
 <img src="http://www.interload.co.il/upload/4947057.jpg" width="100px" height="100px"> &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="http://www.interload.co.il/upload/1123484.jpg" width="100px" height="100px">
+<img src="https://media.toofab.com/2017/03/08/0308-thor-main2-480x360.jpg" width="100px" height="100px">
+
+[comment]:http://www.interload.co.il/upload/1123484.jpg
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;[_Ori Halyo_](https://github.com/OriHalyo)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [_Itamar Goldstein_](https://github.com/itamargs)
-
 
 <br/>
 
