@@ -9,7 +9,6 @@
 
 <br/>
 
-
 ## Team Diversity
 
 We both B.Sc student in our finale year of our degree.
