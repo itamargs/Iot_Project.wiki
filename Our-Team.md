@@ -2,7 +2,7 @@
 ## Team Members:
 
 <img src="http://blog.pourhousetrivia.com/wp-content/uploads/2017/05/Captain-America.jpg" width="120px" height="100px"> &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://media.toofab.com/2017/03/08/0308-thor-main2-480x360.jpg" width="100px" height="100px">
+<img src="https://media.toofab.com/2017/03/08/0308-thor-main2-480x360.jpg" width="120px" height="100px">
 
 [comment]:http://www.interload.co.il/upload/1123484.jpg
 [comment]:http://www.interload.co.il/upload/4947057.jpg
