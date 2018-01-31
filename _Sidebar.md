@@ -3,7 +3,7 @@
 
 * [Our Team](https://github.com/itamargs/Iot_Project/wiki/Our-Team)
 
-* [Home](https://github.com/itamargs/Iot_Project/wiki)
+* [Home](https://github.com/itamargs/Iot_Project/blob/master/README.md)
 
 * Iterations: 
     * [Iteration 0](https://github.com/itamargs/Iot_Project/wiki/Iteration-0-ZFR) -  ZFR 
