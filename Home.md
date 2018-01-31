@@ -1,6 +1,8 @@
 **HOME**
 -
 
+![](https://mspalliance.com/wp-content/uploads/2017/03/IoT.png)
+
 ## Disclaimer 
 
 This project is developed as part of the requirements for our B.Sc studying at [Azrieli College of Engineering](https://www.jce.ac.il/), Jerusalem, Israel.
