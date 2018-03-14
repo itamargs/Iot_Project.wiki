@@ -18,4 +18,14 @@ Ori:
 ### Issue Management:
 [MVP Issue Board](https://github.com/itamargs/Iot_Project/milestone/2)
 
+# **Iteration Result:**
+We accomplished all our task on time.
+[Alpha ver. prestaion](https://www.dropbox.com/h)
+[Alpha ver. report](https://www.dropbox.com/h)
+
+## Iteration Conclusions
+Now that we done with the research, we should work harder on the development.
+
+## Next Iteration:
+[Iteration 2](https://github.com/itamargs/Iot_Project/wiki/Iteration-2-ASM)
    
