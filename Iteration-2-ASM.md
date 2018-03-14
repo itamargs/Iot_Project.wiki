@@ -12,3 +12,4 @@ Ori:
 * see how active python on IoT device
 
 ## Issue Management
+[Issue Management Board](https://github.com/itamargs/Iot_Project/milestones)
