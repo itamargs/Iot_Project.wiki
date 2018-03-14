@@ -20,8 +20,11 @@ Ori:
 
 # **Iteration Result:**
 We accomplished all our task on time.
-[Alpha ver. prestaion](https://www.dropbox.com/h)
-[Alpha ver. report](https://www.dropbox.com/h)
+
+
+ * [Alpha Ver. Report](https://github.com/itamargs/Iot_Project/blob/master/%D7%93%D7%95%D7%97%20%D7%90%D7%9C%D7%A4%D7%90.pdf)
+  * [Alpha Ver. Presetaion](https://github.com/itamargs/Iot_Project/blob/master/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%93%D7%95%D7%97%20%D7%90%D7%9C%D7%A4%D7%90.pptx)   
+
 
 ## Iteration Conclusions
 Now that we done with the research, we should work harder on the development.
