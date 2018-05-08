@@ -18,3 +18,16 @@ Ori:
 
 ## Issue Management
 [Issue Management Board](https://github.com/itamargs/Iot_Project/milestones)
+
+
+# **Iteration Result:**
+We accomplished all our tasks.
+
+
+## Iteration Conclusions
+We have a delay  with our schedule, it took us too much time the connection python to IoT device due the device was not support python 
+
+
+## Next Iteration:
+[Iteration 3](https://github.com/itamargs/Iot_Project/wiki/Iteration-2-ASM)
+   
