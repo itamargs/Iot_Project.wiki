@@ -14,5 +14,6 @@
 * [Documents](https://github.com/itamargs/Iot_Project/wiki/Documents):
   * [Project Proposal](https://github.com/itamargs/Iot_Project/blob/master/proposal.pdf)
   * [Alpha Ver. Report](https://github.com/itamargs/Iot_Project/blob/master/%D7%93%D7%95%D7%97%20%D7%90%D7%9C%D7%A4%D7%90.pdf)
-  * [Alpha Ver. Presetaion](https://github.com/itamargs/Iot_Project/blob/master/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%93%D7%95%D7%97%20%D7%90%D7%9C%D7%A4%D7%90.pptx)   
+  * [Alpha Ver. Presetaion](https://github.com/itamargs/Iot_Project/blob/master/%D7%9E%D7%A6%D7%92%D7%AA%20%D7%9C%D7%93%D7%95%D7%97%20%D7%90%D7%9C%D7%A4%D7%90.pptx)  
+  * [Useful Docs](https://github.com/itamargs/Iot_Project/wiki/Useful-Docs)  
 
