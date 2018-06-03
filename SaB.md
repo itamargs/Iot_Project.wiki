@@ -1,0 +1,19 @@
+# **Server and Buging**
+
+In this iteration we will finish our server side including establish connection to FireBase, and fixing the last bugs we have.
+This is the last iteration, we have to finish on time so we will have enough time to the finish report.
+
+
+### Roles:
+Itamar:
+1) FireBase Intergartion
+2) Server Functions
+
+Ori:
+1) Server Functions
+2) Testing
+
+### Issue Management:
+[SaC Issue Board](https://github.com/itamargs/Iot_Project/milestone/5)
+
+
