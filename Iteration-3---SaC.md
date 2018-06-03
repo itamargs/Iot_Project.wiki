@@ -16,3 +16,15 @@ Ori:
 ### Issue Management:
 [SaC Issue Board](https://github.com/itamargs/Iot_Project/milestone/4)
 
+
+# **Iteration Result:**
+We wasn't able to run the code on our device, to keep up we moved the testing sector to next and last iteration.
+so far we finish with our client side
+
+
+## Iteration Conclusions
+We keep up on schedule, small delay. needs to figure how to run the code on the device as soon as possible. 
+
+
+## Next Iteration:
+[Iteration 4](https://github.com/itamargs/Iot_Project/wiki/SaB)
