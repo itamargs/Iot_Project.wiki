@@ -15,6 +15,6 @@ Ori:
 2) Testing
 
 ### Issue Management:
-[SaC Issue Board](https://github.com/itamargs/Iot_Project/milestone/5)
+[SaB Issue Board](https://github.com/itamargs/Iot_Project/milestone/5)
 
 
