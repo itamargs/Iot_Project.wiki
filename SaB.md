@@ -4,6 +4,7 @@ In this iteration we will finish our server side including establish connection 
 This might be last iteration, we have to finish on time so we will have enough time to the finish report.
 As well as fixing the running on device bug we have.
 We need to deal with the important features we need, like deleting files after we send them.
+Also, we need some data structure to save the file we have on server 
 
 
 ### Roles:
