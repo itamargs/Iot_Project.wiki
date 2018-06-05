@@ -1,7 +1,8 @@
 # **Sending and compressing**
 
 In this iteration we will create the function that compressing the file we needs to send,
-as well as the function that transmit the relevant data for the source device to detestation device
+as well as the function that transmit the relevant data for the source device to detestation device.
+Plus dealing we that we needs to create each sensor class
 
 
 ### Roles:
@@ -18,6 +19,8 @@ Ori:
 
 
 # **Iteration Result:**
+
+We created each sensor class.
 
 **Compress**
 
@@ -52,6 +55,7 @@ Ori:
         f.close(
 
 **Send**
+
 def sendData(self, path):
         print("device: sending data")
 
