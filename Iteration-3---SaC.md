@@ -7,7 +7,7 @@ as well as the function that transmit the relevant data for the source device to
 ### Roles:
 Itamar:
 1) Compressing data
-2) Testing
+2) Create each sensor class
 
 Ori:
 1) Transmit function
@@ -94,6 +94,7 @@ def sendData(self, path):
 
 ## Iteration Conclusions
 We keep up on schedule, small delay. needs to figure how to run the code on the device as soon as possible. 
+Needs to deal with deleting files. mean we have to delete each file from folder after we send it
 
 
 ## Next Iteration:
