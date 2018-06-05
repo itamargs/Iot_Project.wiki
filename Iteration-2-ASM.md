@@ -107,7 +107,8 @@ class device(ABC):
 
 
 ## Iteration Conclusions
-We have a delay  with our schedule, it took us too much time the connection python to IoT device due the device was not support python 
+We have a delay  with our schedule, it took us too much time the connection python to IoT device due the device was not support python.
+We Decided that we have to create each sensor own class, so we will have to deal with it in the next iteration. 
 
 
 ## Next Iteration:
