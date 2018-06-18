@@ -19,3 +19,8 @@
   * [Beta Report](https://github.com/itamargs/Iot_Project/blob/master/Beta_Report.pdf)
   * [Useful Docs](https://github.com/itamargs/Iot_Project/wiki/Useful-Docs)  
 
+* [Tools we use:](https://github.com/itamargs/Iot_Project/wiki/Tools-We-use)
+  * [Pydub](https://github.com/jiaaro/pydub/blob/master/README.markdown)
+  * [Pyrebase](https://github.com/thisbejim/Pyrebase)
+  * [Pickle](https://docs.python.org/3/library/pickle.html#data-stream-format)
+  * [LinkitSmart](https://github.com/MediaTek-Labs/linkit-smart-7688-feed)
