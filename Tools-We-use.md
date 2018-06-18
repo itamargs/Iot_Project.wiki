@@ -11,4 +11,8 @@
 * [LinkitSmart](https://github.com/MediaTek-Labs/linkit-smart-7688-feed)
   Use for IoT device which run the code.
 
+* [Firebase](https://firebase.google.com/docs/)
+  Cloud service provided by google
+
+
 
