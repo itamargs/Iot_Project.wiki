@@ -24,3 +24,4 @@
   * [Pyrebase](https://github.com/thisbejim/Pyrebase)
   * [Pickle](https://docs.python.org/3/library/pickle.html#data-stream-format)
   * [LinkitSmart](https://github.com/MediaTek-Labs/linkit-smart-7688-feed)
+  * [Firebase](https://firebase.google.com/docs/)
